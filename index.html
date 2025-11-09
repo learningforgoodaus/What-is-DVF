@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Understanding Forms of Violence</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Load Inter font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        /* Apply the Inter font */
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+
+        /* Define brand colors for easier use (optional, as Tailwind v3+ supports arbitrary values) */
+        :root {
+            --color-light-purple: #C6B4D9;
+            --color-deep-purple: #513873;
+            --color-dark-purple: #413659;
+            --color-light-gray: #F2F2F2;
+            --color-muted-purple: #9C7F9D;
+        }
+
+        /* Style for the active tab */
+        .tab-button.active {
+            color: #513873; /* --color-deep-purple */
+            border-bottom-color: #513873; /* --color-deep-purple */
+            background-color: white;
+        }
+    </style>
+</head>
+<body class="bg-[#F2F2F2] min-h-screen p-4 md:p-8 flex items-center justify-center">
+
+    <!-- Main Content Card -->
+    <div class="max-w-3xl w-full bg-white rounded-2xl shadow-xl overflow-hidden my-8">
+        
+        <!-- Header -->
+        <header class="p-6 md:p-8 bg-[#513873]">
+            <h1 class="text-2xl md:text-3xl font-bold text-center text-[#F2F2F2]">
+                What is Domestic, Family & Sexualised Violence?
+            </h1>
+        </header>
+
+        <!-- Tab Navigation -->
+        <nav class="flex border-b border-gray-200 bg-gray-50">
+            <button 
+                class="tab-button flex-1 p-4 text-sm sm:text-base font-semibold cursor-pointer transition-all duration-200 border-b-4 border-transparent text-[#9C7F9D] hover:bg-white focus:outline-none active"
+                data-tab="domestic">
+                1. Domestic Violence
+            </button>
+            <button 
+                class="tab-button flex-1 p-4 text-sm sm:text-base font-semibold cursor-pointer transition-all duration-200 border-b-4 border-transparent text-[#9C7F9D] hover:bg-white focus:outline-none"
+                data-tab="family">
+                2. Family Violence
+            </button>
+            <button 
+                class="tab-button flex-1 p-4 text-sm sm:text-base font-semibold cursor-pointer transition-all duration-200 border-b-4 border-transparent text-[#9C7F9D] hover:bg-white focus:outline-none"
+                data-tab="sexualised">
+                3. Sexualised Violence
+            </button>
+        </nav>
+
+        <!-- Tab Content -->
+        <main class="p-6 md:p-8">
+            
+            <!-- Domestic Violence Panel -->
+            <div id="domestic" class="tab-panel space-y-4">
+                <h2 class="text-2xl font-bold text-[#513873] mb-4">Domestic Violence</h2>
+                <p class="text-[#413659] leading-relaxed">
+                    This refers to a pattern of abusive behaviour in an intimate relationship used by one partner to gain or maintain power and control over the other.
+                </p>
+                <div>
+                    <h3 class="text-lg font-semibold text-[#513873] mb-2">Who it involves:</h3>
+                    <p class="text-[#413659]">Current or former intimate partners, such as spouses, de facto partners, or dating partners.</p>
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold text-[#513873] mb-2">What it includes:</h3>
+                    <p class="text-[#413659] mb-3">It is not just physical violence. It can also include:</p>
+                    <ul class="list-disc list-inside pl-4 space-y-1 text-[#413659] marker:text-[#513873]">
+                        <li>Emotional or psychological abuse (e.g., insults, gaslighting, intimidation)</li>
+                        <li>Financial abuse (e.g., controlling money, preventing someone from working)</li>
+                        <li>Social abuse (e.g., isolating someone from their friends and family)</li>
+                        <li>Sexual abuse</li>
+                        <li>Stalking and technology-facilitated abuse</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Family Violence Panel -->
+            <div id="family" class="tab-panel space-y-4 hidden">
+                <h2 class="text-2xl font-bold text-[#513873] mb-4">Family Violence</h2>
+                <p class="text-[#413659] leading-relaxed">
+                    This is a broader term that includes domestic violence but also covers violence between other family members.
+                </p>
+                <div>
+                    <h3 class="text-lg font-semibold text-[#513873] mb-2">Who it involves:</h3>
+                    <p class="text-[#413659] mb-3">It can occur between intimate partners, as well as between:</p>
+                     <ul class="list-disc list-inside pl-4 space-y-1 text-[#413659] marker:text-[#513873]">
+                        <li>Parents and children</li>
+                        <li>Siblings</li>
+                        <li>Elders and their family members or carers</li>
+                        <li>Extended family members (e.g., aunts, uncles, grandparents)</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold text-[#513873] mb-2">What it includes:</h3>
+                    <p class="text-[#413659]">Like domestic violence, it is a pattern of power and control and can be physical, emotional, financial, social, or sexual in nature.</p>
+                </div>
+            </div>
+
+            <!-- Sexualised Violence Panel -->
+            <div id="sexualised" class="tab-panel space-y-4 hidden">
+                <h2 class="text-2xl font-bold text-[#513873] mb-4">Sexualised Violence</h2>
+                <p class="text-[#413659] leading-relaxed">
+                    This refers to any sexual act, attempt to obtain a sexual act, or other act directed against a person's sexuality using coercion, that occurs without their free and informed consent.
+                </p>
+                <div>
+                    <h3 class="text-lg font-semibold text-[#513873] mb-2">Who it involves:</h3>
+                    <p class="text-[#413659]">This type of violence can be perpetrated by any person, regardless of their relationship to the victim. This includes a stranger, friend, colleague, intimate partner (domestic violence), or family member (family violence).</p>
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold text-[#513873] mb-2">What it includes:</h3>
+                    <p class="text-[#413659] mb-3">It exists on a spectrum, from non-contact to contact violence:</p>
+                    <ul class="list-disc list-inside pl-4 space-y-1 text-[#413659] marker:text-[#513873]">
+                        <li>Sexual harassment (e.g., unwanted comments or jokes)</li>
+                        <li>Unwanted touching or kissing</li>
+                        <li>Image-based abuse (e.g., sharing intimate photos without consent)</li>
+                        <li>Rape or any other sexual act without consent</li>
+                    </ul>
+                </div>
+            </div>
+        </main>
+
+        <!-- Summary Section -->
+        <footer class="p-6 md:p-8 bg-[#C6B4D9] bg-opacity-30 border-t border-[#C6B4D9]">
+            <h3 class="text-xl font-bold text-[#413659] mb-3">In Summary</h3>
+            <ul class="list-disc list-inside pl-4 space-y-2">
+                <li class="text-[#413659]"><strong class="font-semibold text-[#513873]">Domestic Violence</strong> = Abuse between intimate partners.</li>
+                <li class="text-[#413659]"><strong class="font-semibold text-[#513873]">Family Violence</strong> = A broad term including domestic violence plus abuse between other family members.</li>
+                <li class="text-[#413659]"><strong class="font-semibold text-[#513873]">Sexualised Violence</strong> = Any non-consensual sexual act, which can be a form of domestic or family violence, or it can be perpetrated by someone else.</li>
+            </ul>
+        </footer>
+
+    </div>
+
+    <script>
+        // JavaScript for tab functionality
+        document.addEventListener('DOMContentLoaded', () => {
+            const tabButtons = document.querySelectorAll('.tab-button');
+            const tabPanels = document.querySelectorAll('.tab-panel');
+
+            tabButtons.forEach(button => {
+                button.addEventListener('click', () => {
+                    const tabId = button.getAttribute('data-tab');
+
+                    // Update button active state
+                    tabButtons.forEach(btn => {
+                        btn.classList.remove('active');
+                    });
+                    button.classList.add('active');
+
+                    // Show/hide content panels
+                    tabPanels.forEach(panel => {
+                        if (panel.id === tabId) {
+                            panel.classList.remove('hidden');
+                        } else {
+                            panel.classList.add('hidden');
+                        }
+                    });
+                });
+            });
+        });
+    </script>
+
+</body>
+</html>
