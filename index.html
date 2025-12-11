@@ -17,24 +17,26 @@
             font-family: 'Inter', sans-serif;
         }
 
-        /* Define brand colors for easier use (optional, as Tailwind v3+ supports arbitrary values) */
+        /* Define brand colors for easier use */
         :root {
             --color-light-purple: #C6B4D9;
             --color-deep-purple: #513873;
             --color-dark-purple: #413659;
             --color-light-gray: #F2F2F2;
             --color-muted-purple: #9C7F9D;
+            --bg-page: #F6F5F8;
         }
 
         /* Style for the active tab */
         .tab-button.active {
             color: #513873; /* --color-deep-purple */
             border-bottom-color: #513873; /* --color-deep-purple */
-          background-color: #F2F2F2;
+            background-color: #F6F5F8; /* Matches page background style */
         }
     </style>
 </head>
-<body class="bg-[#F2F2F2] min-h-screen p-4 md:p-8 flex items-center justify-center">
+<!-- Updated background color here to #F6F5F8 -->
+<body class="bg-[#F6F5F8] min-h-screen p-4 md:p-8 flex items-center justify-center">
 
     <!-- Main Content Card -->
     <div class="max-w-3xl w-full bg-white rounded-2xl shadow-xl overflow-hidden my-8">
@@ -47,7 +49,7 @@
         </header>
 
         <!-- Tab Navigation -->
-        <nav class="flex border-b border-#F6F5F8-200 bg-#F6F5F8-50">
+        <nav class="flex border-b border-gray-200 bg-gray-50">
             <button 
                 class="tab-button flex-1 p-4 text-sm sm:text-base font-semibold cursor-pointer transition-all duration-200 border-b-4 border-transparent text-[#9C7F9D] hover:bg-white focus:outline-none active"
                 data-tab="domestic">
@@ -136,15 +138,7 @@
             </div>
         </main>
 
-        <!-- Summary Section -->
-        <footer class="p-6 md:p-8 bg-[#C6B4D9] bg-opacity-30 border-t border-[#C6B4D9]">
-            <h3 class="text-xl font-bold text-[#413659] mb-3">In Summary</h3>
-            <ul class="list-disc list-inside pl-4 space-y-2">
-                <li class="text-[#413659]"><strong class="font-semibold text-[#513873]">Domestic Violence</strong> = Abuse between intimate partners.</li>
-                <li class="text-[#413659]"><strong class="font-semibold text-[#513873]">Family Violence</strong> = A broad term including domestic violence plus abuse between other family members.</li>
-                <li class="text-[#413659]"><strong class="font-semibold text-[#513873]">Sexualised Violence</strong> = Any non-consensual sexual act, which can be a form of domestic or family violence, or it can be perpetrated by someone else.</li>
-            </ul>
-        </footer>
+        <!-- Summary Section Removed -->
 
     </div>
 
@@ -178,6 +172,4 @@
     </script>
 
 </body>
-
 </html>
-
